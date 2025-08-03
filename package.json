@@ -3,7 +3,7 @@
   "displayName": "Git Auto Stage",
   "description": "Automatically run git add -u on file save in Git repositories",
   "version": "1.0.0",
-  "publisher": "your-publisher-name",
+  "publisher": "yyakovskind",
   "engines": {
     "vscode": "^1.60.0"
   },
