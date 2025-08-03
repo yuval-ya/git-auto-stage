@@ -1,0 +1,53 @@
+{
+  "name": "git-auto-stage",
+  "displayName": "Git Auto Stage",
+  "description": "Automatically run git add -u on file save in Git repositories",
+  "version": "1.0.0",
+  "publisher": "your-publisher-name",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "SCM Providers",
+    "Other"
+  ],
+  "keywords": [
+    "git",
+    "stage",
+    "auto",
+    "save",
+    "version control"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "configuration": {
+      "title": "Git Auto Stage",
+      "properties": {
+        "gitAutoStage.enable": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable automatic git staging on file save"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.60.0",
+    "@types/node": "16.x",
+    "typescript": "^4.9.4"
+  },
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/git-auto-stage.git"
+  },
+  "license": "MIT"
+} 
